@@ -1,0 +1,511 @@
+id,ville,quartier,type_bien,superficie_m2,nb_chambres,nb_salles_bain,etage,age_bien_ans,proximite_ecole,proximite_transport,proximite_commerces,etat,prix_mad,categorie_prix
+1,Casablanca,Maarif,Studio,34,1,1,8,6,0,1,0,Bon état,431000,Abordable
+2,Casablanca,Ain Diab,Duplex,162,5,4,9,38,1,1,1,Neuf,3532000,Premium
+3,Rabat,Akkari,Appartement,91,2,1,2,36,0,0,0,A rénover,552000,Abordable
+4,Fes,Ville Nouvelle,Studio,30,1,1,6,6,0,1,1,A rénover,150000,Abordable
+5,Fes,Route Imouzzer,Studio,31,1,1,7,4,1,1,1,Bon état,166000,Abordable
+6,Rabat,Youssoufia,Studio,45,1,1,1,0,1,1,0,Neuf,418000,Abordable
+7,Tanger,Iberia,Duplex,177,4,3,6,5,0,1,0,Neuf,2934000,Premium
+8,Fes,Saiss,Villa,181,7,6,0,28,1,1,0,Neuf,4000000,Premium
+9,Fes,Aouinat Hajjaj,Appartement,124,4,3,2,37,0,0,1,A rénover,536000,Abordable
+10,Fes,Aouinat Hajjaj,Villa,353,4,3,0,27,0,1,1,A rénover,3621000,Premium
+11,Marrakech,Massira,Studio,43,1,1,7,7,1,0,0,Bon état,306000,Abordable
+12,Fes,Saiss,Duplex,138,4,3,1,15,1,1,0,A rénover,1756000,Premium
+13,Tanger,Mesnana,Studio,32,1,1,10,18,1,0,0,Neuf,197000,Abordable
+14,Casablanca,Bernoussi,Villa,424,4,3,0,14,1,0,0,Neuf,10796000,Premium
+15,Tanger,Mesnana,Appartement,118,3,2,10,36,0,1,1,Bon état,834000,Moyen
+16,Marrakech,Hivernage,Appartement,154,3,2,4,36,0,0,1,Bon état,1887000,Premium
+17,Tanger,Iberia,Villa,369,6,5,0,13,1,0,0,A rénover,4704000,Premium
+18,Casablanca,Hay Hassani,Studio,48,1,1,6,9,0,1,0,Neuf,413000,Abordable
+19,Tanger,Iberia,Studio,48,1,1,2,30,0,0,0,Neuf,251000,Abordable
+20,Casablanca,Maarif,Villa,265,7,6,0,31,1,0,1,Neuf,8457000,Premium
+21,Fes,Saiss,Studio,39,1,1,10,4,0,0,0,Neuf,370000,Abordable
+22,Fes,Ville Nouvelle,Studio,27,1,1,1,17,0,0,1,Neuf,165000,Abordable
+23,Casablanca,Maarif,Duplex,148,3,2,8,29,0,0,0,Bon état,2670000,Premium
+24,Tanger,Malabata,Duplex,142,5,4,8,17,1,1,1,A rénover,1944000,Premium
+25,Fes,Saiss,Villa,232,6,5,0,17,0,1,0,Neuf,5270000,Premium
+26,Rabat,Hassan,Studio,52,1,1,9,25,1,0,0,A rénover,237000,Abordable
+27,Marrakech,Massira,Duplex,121,5,4,9,37,1,0,1,Neuf,1496000,Moyen
+28,Tanger,Mesnana,Studio,53,1,1,9,32,1,1,0,A rénover,199000,Abordable
+29,Fes,Saiss,Villa,390,4,3,0,17,0,0,0,Neuf,9672000,Premium
+30,Rabat,Agdal,Studio,49,1,1,10,38,0,0,0,A rénover,288000,Abordable
+31,Casablanca,Hay Hassani,Duplex,121,4,3,3,15,0,1,1,Neuf,2483000,Premium
+32,Fes,Route Imouzzer,Appartement,124,4,3,10,27,0,0,0,A rénover,587000,Abordable
+33,Tanger,Boukhalef,Studio,26,1,1,6,7,0,0,0,A rénover,150000,Abordable
+34,Rabat,Hay Riad,Appartement,131,2,1,10,34,1,0,1,A rénover,1328000,Moyen
+35,Fes,Narjiss,Studio,58,1,1,3,22,1,1,0,Neuf,325000,Abordable
+36,Tanger,Iberia,Appartement,132,4,3,0,38,1,1,0,A rénover,764000,Moyen
+37,Fes,Ville Nouvelle,Studio,55,1,1,0,23,1,0,1,A rénover,181000,Abordable
+38,Marrakech,Daoudiate,Studio,31,1,1,2,27,1,1,1,A rénover,150000,Abordable
+39,Marrakech,Targa,Villa,351,4,3,0,14,1,0,1,Bon état,7190000,Premium
+40,Tanger,Mesnana,Appartement,137,3,2,3,13,1,1,1,Bon état,1220000,Moyen
+41,Casablanca,Hay Hassani,Villa,359,7,6,0,39,0,1,0,Neuf,6915000,Premium
+42,Fes,Ville Nouvelle,Studio,26,1,1,10,17,1,1,0,Bon état,150000,Abordable
+43,Tanger,California,Duplex,155,5,4,4,8,0,1,0,Bon état,2776000,Premium
+44,Rabat,Akkari,Villa,388,7,6,0,33,1,0,0,Neuf,7555000,Premium
+45,Fes,Narjiss,Duplex,129,4,3,2,36,0,1,1,Bon état,1175000,Moyen
+46,Marrakech,Massira,Villa,289,6,5,0,31,0,0,0,Neuf,4821000,Premium
+47,Tanger,Boukhalef,Duplex,181,4,3,0,2,0,1,0,Bon état,2453000,Premium
+48,Fes,Saiss,Appartement,81,4,3,,0,0,0,0,,762000,Moyen
+49,Marrakech,Targa,Duplex,178,4,3,3,15,1,0,1,Neuf,2853000,Premium
+50,Tanger,Iberia,Appartement,132,2,1,9,34,0,0,1,A rénover,684000,Moyen
+51,Marrakech,Gueliz,Villa,369,6,5,0,10,1,1,0,A rénover,8684000,Premium
+52,Fes,Saiss,Duplex,202,5,4,1,18,0,1,0,Neuf,3738000,Premium
+53,Marrakech,Hivernage,Appartement,115,2,1,10,6,1,0,1,Neuf,2128000,Premium
+54,Tanger,Boukhalef,Studio,28,1,1,10,21,0,1,0,A rénover,150000,Abordable
+55,Casablanca,Bernoussi,Studio,48,1,1,7,,1,0,0,A rénover,245000,Abordable
+56,Fes,Narjiss,Duplex,125,4,3,5,15,1,1,1,Neuf,1677000,Premium
+57,Casablanca,Ain Diab,Appartement,83,3,2,7,35,1,0,0,Neuf,1411000,Moyen
+58,Tanger,Mesnana,Studio,40,1,1,6,5,1,0,0,Bon état,252000,Abordable
+59,Casablanca,Bernoussi,Studio,51,1,1,1,8,0,0,1,Bon état,364000,Abordable
+60,Tanger,Mesnana,Duplex,131,4,3,7,20,0,1,0,Neuf,1696000,Premium
+61,Rabat,Hassan,Villa,374,5,4,0,8,1,1,1,Bon état,8026000,Premium
+62,Casablanca,Bernoussi,Studio,54,1,1,4,27,1,0,0,Bon état,330000,Abordable
+63,Fes,Ville Nouvelle,Duplex,210,5,,6,18,0,1,0,Bon état,1968000,Premium
+64,Rabat,Akkari,Duplex,154,5,4,8,14,1,0,0,Neuf,2881000,Premium
+65,Fes,Narjiss,Studio,28,1,1,10,30,1,0,0,Bon état,150000,Abordable
+66,Fes,Ville Nouvelle,Villa,370,4,3,0,15,0,1,0,A rénover,4057000,Premium
+67,Tanger,Boukhalef,Villa,360,5,4,0,8,1,0,0,A rénover,4156000,Premium
+68,Casablanca,Hay Hassani,Villa,307,4,3,0,22,1,0,0,Neuf,8252000,Premium
+69,Casablanca,Sidi Maarouf,Duplex,194,4,3,8,11,0,0,0,Bon état,3145000,Premium
+70,Marrakech,Daoudiate,Studio,57,1,1,8,31,1,0,0,Bon état,314000,Abordable
+71,Casablanca,Bernoussi,Appartement,141,4,3,9,7,1,1,0,Bon état,1717000,Premium
+72,Tanger,Iberia,Duplex,198,5,4,9,38,0,0,1,Bon état,1923000,Premium
+73,Casablanca,Sidi Maarouf,Studio,57,1,1,8,28,1,0,1,A rénover,267000,Abordable
+74,Casablanca,Sidi Maarouf,Studio,,1,1,10,11,1,0,1,Bon état,406000,Abordable
+75,Rabat,Hay Riad,Studio,36,1,1,,3,0,0,0,Neuf,486000,Abordable
+76,Tanger,Mesnana,Appartement,82,4,3,9,5,1,0,0,Bon état,830000,Moyen
+77,Rabat,Hay Riad,Appartement,78,3,2,3,11,0,0,0,A rénover,959000,Moyen
+78,Casablanca,Bernoussi,Duplex,213,4,3,2,26,1,1,1,A rénover,2381000,Premium
+79,Casablanca,Ain Diab,Studio,34,1,1,1,15,1,1,0,A rénover,272000,Abordable
+80,Fes,Aouinat Hajjaj,Duplex,124,3,2,,25,0,1,0,Bon état,1253000,Moyen
+81,Marrakech,Hivernage,Villa,444,5,4,0,3,1,1,0,A rénover,9435000,Premium
+82,Fes,Saiss,Duplex,134,4,3,1,24,0,0,1,Bon état,2036000,Premium
+83,Rabat,Youssoufia,Villa,242,5,4,0,8,0,1,0,Bon état,5246000,Premium
+84,Fes,Saiss,Villa,479,5,4,0,25,1,1,1,Neuf,11060000,Premium
+85,Marrakech,Massira,Villa,350,4,3,0,37,0,1,1,A rénover,4190000,Premium
+86,Rabat,Agdal,Duplex,172,4,3,8,29,1,0,0,Bon état,3143000,Premium
+87,Rabat,Youssoufia,Appartement,131,4,3,1,11,1,0,0,Bon état,1636000,Premium
+88,Fes,Narjiss,Duplex,150,5,4,2,27,1,1,1,A rénover,1031000,Moyen
+89,Fes,Narjiss,Villa,205,5,4,0,40,0,0,0,Bon état,2101000,Premium
+90,Rabat,Agdal,Duplex,177,5,4,8,15,0,1,0,Neuf,4204000,Premium
+91,Fes,Route Imouzzer,Duplex,181,4,3,5,11,0,1,1,Neuf,2566000,Premium
+92,Fes,Aouinat Hajjaj,Duplex,137,5,4,7,17,0,0,1,Neuf,1741000,Premium
+93,Rabat,Hassan,Appartement,107,4,3,8,9,1,0,0,Bon état,1229000,Moyen
+94,Fes,Saiss,Villa,234,5,4,0,28,1,1,1,Neuf,5641000,Premium
+95,Fes,Narjiss,Studio,27,1,1,0,35,1,0,1,Neuf,150000,Abordable
+96,Marrakech,Daoudiate,Villa,368,7,6,0,29,1,1,1,Neuf,8157000,Premium
+97,Tanger,Mesnana,Villa,263,7,6,0,4,0,1,0,Bon état,4397000,Premium
+98,Marrakech,Gueliz,Villa,319,6,5,0,21,1,0,0,Neuf,9967000,Premium
+99,Marrakech,Massira,Studio,25,1,1,4,23,0,0,0,Bon état,150000,Abordable
+100,Marrakech,Hivernage,Appartement,135,4,3,8,21,0,1,1,A rénover,1633000,Premium
+101,Marrakech,Massira,Duplex,166,3,2,,3,0,1,1,Neuf,2993000,Premium
+102,Rabat,Hassan,Studio,47,1,1,4,25,0,1,1,Bon état,302000,Abordable
+103,Casablanca,Ain Diab,Duplex,214,3,2,8,24,0,0,1,Bon état,4465000,Premium
+104,Rabat,Akkari,Duplex,134,4,3,7,2,0,1,1,Neuf,2830000,Premium
+105,Fes,Saiss,Studio,54,1,1,10,1,0,1,1,Bon état,459000,Abordable
+106,Rabat,Youssoufia,Villa,216,4,3,0,10,1,1,1,Neuf,5847000,Premium
+107,Tanger,Iberia,Villa,415,6,5,0,34,1,1,1,Neuf,7730000,Premium
+108,Tanger,Boukhalef,Duplex,130,5,4,8,34,0,1,0,Bon état,1135000,Moyen
+109,Fes,Ville Nouvelle,Studio,27,1,1,3,25,0,0,0,Bon état,150000,Abordable
+110,Tanger,Iberia,Appartement,144,2,1,9,10,0,1,0,,1623000,Premium
+111,Fes,Saiss,Appartement,145,3,2,6,23,1,0,1,Bon état,1659000,Premium
+112,Marrakech,Gueliz,Duplex,147,4,3,3,31,1,1,1,Bon état,2680000,Premium
+113,Casablanca,Maarif,Appartement,91,2,1,7,23,1,0,0,Neuf,1826000,Premium
+114,Tanger,Malabata,Appartement,155,2,1,7,10,0,0,1,Bon état,2240000,Premium
+115,Tanger,Iberia,Villa,195,5,4,0,38,1,0,0,Neuf,2798000,Premium
+116,Tanger,Mesnana,Villa,414,4,3,0,8,1,0,1,Bon état,7798000,Premium
+117,Casablanca,Sidi Maarouf,Studio,55,1,1,2,13,0,1,1,A rénover,292000,Abordable
+118,Marrakech,Massira,Studio,48,1,1,8,31,1,0,1,Bon état,284000,Abordable
+119,Marrakech,Gueliz,Duplex,137,3,2,6,35,1,1,1,Bon état,2469000,Premium
+120,Rabat,Youssoufia,Appartement,61,3,2,9,38,0,1,1,Bon état,616000,Moyen
+121,Tanger,Boukhalef,Duplex,204,5,4,2,31,0,0,1,Neuf,2592000,Premium
+122,Casablanca,Bernoussi,Appartement,159,2,1,3,37,1,1,0,A rénover,1115000,Moyen
+123,Fes,Route Imouzzer,Appartement,147,4,3,1,34,1,1,0,Bon état,988000,Moyen
+124,Casablanca,Ain Diab,Appartement,123,3,2,10,21,0,0,0,Neuf,2586000,Premium
+125,Casablanca,Sidi Maarouf,Villa,200,5,4,0,28,1,0,1,Bon état,4335000,Premium
+126,Fes,Saiss,Villa,405,5,4,0,14,0,1,0,Neuf,9655000,Premium
+127,Tanger,Boukhalef,Studio,25,1,1,6,18,0,0,1,Neuf,152000,Abordable
+128,Casablanca,Sidi Maarouf,Studio,49,1,1,0,18,1,1,0,A rénover,291000,Abordable
+129,Rabat,Youssoufia,Villa,444,7,6,0,38,0,1,0,Neuf,8410000,Premium
+130,Fes,Route Imouzzer,Villa,215,4,3,0,14,1,0,0,Neuf,3629000,Premium
+131,Marrakech,Targa,Appartement,97,4,3,4,,0,1,1,Bon état,800000,Moyen
+132,Tanger,Boukhalef,Appartement,93,2,1,6,32,0,0,1,Bon état,759000,Moyen
+133,Tanger,Iberia,Villa,369,6,5,0,13,1,0,0,A rénover,4704000,Premium
+134,Casablanca,Maarif,Villa,424,4,3,0,8,0,1,0,Neuf,18064000,Premium
+135,Marrakech,Daoudiate,Villa,190,7,6,0,22,0,1,0,Bon état,3424000,Premium
+136,Tanger,Mesnana,Studio,54,1,1,7,28,0,1,0,A rénover,174000,Abordable
+137,Casablanca,Ain Diab,Duplex,161,3,2,2,17,0,1,0,Neuf,4813000,Premium
+138,Rabat,Agdal,Studio,45,1,1,6,11,0,0,1,A rénover,345000,Abordable
+139,Fes,Narjiss,Duplex,165,3,2,3,31,0,0,1,Bon état,1377000,Moyen
+140,Tanger,Boukhalef,Appartement,109,3,2,10,25,0,1,0,A rénover,663000,Moyen
+141,Marrakech,Daoudiate,Duplex,129,3,2,2,21,0,1,1,A rénover,1215000,Moyen
+142,Fes,Route Imouzzer,Studio,53,1,1,6,36,1,0,1,Bon état,219000,Abordable
+143,Casablanca,Sidi Maarouf,Studio,60,1,1,9,22,1,1,0,A rénover,348000,Abordable
+144,Tanger,Iberia,Duplex,160,3,2,3,17,0,0,1,A rénover,1229000,Moyen
+145,Fes,Aouinat Hajjaj,Villa,356,4,3,0,30,0,1,1,Neuf,5051000,Premium
+146,Marrakech,Hivernage,Villa,380,6,5,0,3,0,1,1,Neuf,13536000,Premium
+147,Tanger,Mesnana,Villa,294,4,3,0,1,1,1,1,A rénover,4169000,Premium
+148,Tanger,Iberia,Studio,33,1,1,10,15,0,1,0,Neuf,203000,Abordable
+149,Fes,Narjiss,Duplex,146,4,3,4,0,0,0,0,A rénover,1357000,Moyen
+150,Casablanca,Ain Diab,Duplex,194,3,2,5,23,1,0,1,Neuf,4961000,Premium
+151,Fes,Saiss,Appartement,160,3,2,3,8,0,0,0,A rénover,1350000,Moyen
+152,Tanger,Malabata,Duplex,160,4,3,1,5,0,1,1,Bon état,3233000,Premium
+153,Tanger,Malabata,Appartement,138,4,3,9,15,1,1,1,A rénover,1447000,Moyen
+154,Casablanca,Bernoussi,Studio,38,1,1,2,36,0,1,0,Neuf,274000,Abordable
+155,Fes,Aouinat Hajjaj,Appartement,136,2,1,10,6,0,0,0,Bon état,1110000,Moyen
+156,Rabat,Agdal,Studio,47,1,1,10,18,1,0,0,Neuf,541000,Abordable
+157,Fes,Route Imouzzer,Appartement,153,2,1,4,4,0,0,0,A rénover,911000,Moyen
+158,Tanger,Malabata,Appartement,106,2,1,6,5,1,1,0,Neuf,1701000,Premium
+159,Fes,Ville Nouvelle,Duplex,151,3,2,10,24,1,0,1,Neuf,1754000,Premium
+160,Marrakech,Massira,Duplex,179,5,4,4,35,1,0,0,A rénover,1494000,Moyen
+161,Fes,Saiss,Appartement,153,3,2,1,34,0,0,1,A rénover,1033000,Moyen
+162,Rabat,Akkari,Duplex,138,5,4,10,17,1,1,1,Neuf,2618000,Premium
+163,Rabat,Akkari,Studio,30,1,1,6,0,1,0,1,Bon état,246000,Abordable
+164,Casablanca,Ain Diab,Duplex,157,4,3,2,8,1,0,1,A rénover,3165000,Premium
+165,Marrakech,Massira,Appartement,158,3,2,8,0,1,1,0,Neuf,2305000,Premium
+166,Rabat,Akkari,Appartement,82,4,3,5,26,0,1,0,A rénover,571000,Abordable
+167,Rabat,Akkari,Duplex,120,4,3,3,8,1,0,1,Neuf,2387000,Premium
+168,Tanger,Iberia,Villa,321,7,6,0,40,0,1,1,,5144000,Premium
+169,Marrakech,Daoudiate,Villa,493,4,3,0,4,1,1,1,A rénover,7951000,Premium
+170,Fes,Ville Nouvelle,Villa,189,6,5,,39,0,1,0,A rénover,1730000,Premium
+171,Tanger,Malabata,Duplex,164,4,3,0,22,1,1,0,Neuf,3355000,Premium
+172,Marrakech,Targa,Villa,274,4,3,0,32,0,1,1,Neuf,5175000,Premium
+173,Tanger,Iberia,Villa,217,7,6,0,22,1,1,1,Bon état,3734000,Premium
+174,Casablanca,Hay Hassani,Duplex,137,4,3,3,33,0,0,1,A rénover,1317000,Moyen
+175,Casablanca,Sidi Maarouf,Villa,261,6,5,0,35,0,1,0,Neuf,6148000,Premium
+176,Casablanca,Hay Hassani,Villa,320,6,5,0,29,1,0,0,Neuf,7133000,Premium
+177,Rabat,Hassan,Villa,349,7,6,0,29,0,1,0,Neuf,7576000,Premium
+178,Rabat,Akkari,Studio,40,1,1,0,0,0,0,1,Neuf,399000,Abordable
+179,Marrakech,Targa,Duplex,178,4,3,3,15,1,0,1,Neuf,2853000,Premium
+180,Rabat,Hassan,Studio,49,1,1,7,29,0,0,1,Neuf,358000,Abordable
+181,Fes,Aouinat Hajjaj,Studio,35,1,1,1,2,1,1,1,A rénover,151000,Abordable
+182,Tanger,Iberia,Studio,34,1,1,9,36,1,1,1,Neuf,170000,Abordable
+183,Rabat,Akkari,Villa,227,6,5,0,7,0,1,0,Neuf,6391000,Premium
+184,Rabat,Akkari,Duplex,167,5,4,4,5,1,0,1,A rénover,2270000,Premium
+185,Fes,Route Imouzzer,Studio,36,1,1,7,27,0,1,1,Bon état,169000,Abordable
+186,Fes,Aouinat Hajjaj,Studio,39,1,1,9,14,0,0,1,Neuf,233000,Abordable
+187,Marrakech,Gueliz,Villa,348,7,6,0,31,1,1,0,Bon état,7702000,Premium
+188,Rabat,Youssoufia,Duplex,185,3,2,6,5,0,1,1,Neuf,3600000,Premium
+189,Tanger,Boukhalef,Duplex,173,4,3,3,32,0,1,1,Neuf,2010000,Premium
+190,Fes,Narjiss,Villa,395,7,6,0,11,1,1,0,Bon état,5812000,Premium
+191,Marrakech,Targa,Duplex,154,4,3,5,37,1,1,0,Neuf,2194000,Premium
+192,Marrakech,Targa,Studio,32,1,1,4,32,1,1,1,Bon état,186000,Abordable
+193,Casablanca,Maarif,Studio,40,1,1,3,8,0,0,1,Neuf,495000,Abordable
+194,Marrakech,Daoudiate,Villa,387,6,5,0,29,0,0,0,Bon état,5901000,Premium
+195,Casablanca,Sidi Maarouf,Appartement,68,3,2,0,18,1,0,0,A rénover,659000,Moyen
+196,Rabat,Hassan,Studio,45,1,1,1,5,1,1,1,Bon état,362000,Abordable
+197,Marrakech,Hivernage,Studio,27,1,1,1,38,1,1,1,Bon état,212000,Abordable
+198,Marrakech,Gueliz,Studio,25,1,1,,31,0,1,1,A rénover,162000,Abordable
+199,Tanger,Malabata,Studio,50,1,1,3,36,0,0,1,Bon état,344000,Abordable
+200,Tanger,Malabata,Villa,257,4,3,0,26,0,0,1,A rénover,4348000,Premium
+201,Marrakech,Gueliz,Duplex,206,4,3,2,40,1,0,1,A rénover,2265000,Premium
+202,Marrakech,Gueliz,Villa,196,6,5,0,21,0,0,0,Bon état,5321000,Premium
+203,Fes,Narjiss,Studio,55,1,1,8,9,0,1,0,Bon état,302000,Abordable
+204,Tanger,Malabata,Studio,49,1,1,5,11,1,0,1,Bon état,409000,Abordable
+205,Fes,Route Imouzzer,Studio,59,1,1,9,11,1,1,1,A rénover,242000,Abordable
+206,Casablanca,Ain Diab,Villa,214,4,3,0,38,0,1,0,Neuf,6838000,Premium
+207,Tanger,Boukhalef,Villa,479,7,6,0,5,1,0,0,Neuf,9545000,Premium
+208,Rabat,Akkari,Villa,390,7,6,0,3,0,0,1,A rénover,6512000,Premium
+209,Casablanca,Bernoussi,Duplex,188,5,4,7,36,0,1,1,Neuf,2927000,Premium
+210,Casablanca,Sidi Maarouf,Appartement,65,2,1,2,2,0,0,1,Neuf,973000,Moyen
+211,Fes,Aouinat Hajjaj,Duplex,151,4,3,6,12,0,0,1,Bon état,1575000,Premium
+212,Fes,Ville Nouvelle,Villa,490,4,3,0,11,1,0,0,Neuf,8672000,Premium
+213,Fes,Saiss,Villa,460,6,5,0,39,0,0,0,Neuf,7940000,Premium
+214,Rabat,Youssoufia,Studio,45,1,1,8,5,0,0,0,Bon état,329000,Abordable
+215,Tanger,California,Villa,195,4,3,0,33,0,1,1,Bon état,3849000,Premium
+216,Casablanca,Maarif,Appartement,112,2,1,10,14,0,0,0,Neuf,2329000,Premium
+217,Fes,Aouinat Hajjaj,Studio,41,1,1,3,20,0,1,1,Neuf,240000,Abordable
+218,Casablanca,Sidi Maarouf,Studio,29,1,1,8,34,0,1,1,Neuf,223000,Abordable
+219,Tanger,California,Duplex,121,5,4,2,26,0,0,1,Bon état,1786000,Premium
+220,Fes,Route Imouzzer,Duplex,207,3,2,5,31,1,0,0,Bon état,1649000,Premium
+221,Fes,Narjiss,Studio,50,1,1,5,17,0,0,0,A rénover,157000,Abordable
+222,Tanger,Iberia,Villa,306,6,5,0,28,0,0,0,Neuf,4507000,Premium
+223,Marrakech,Hivernage,Studio,35,1,1,7,35,1,0,0,Neuf,339000,Abordable
+224,Tanger,Iberia,Studio,28,1,1,5,32,0,1,1,Bon état,150000,Abordable
+225,Rabat,Youssoufia,Appartement,143,4,3,0,5,1,1,1,A rénover,1404000,Moyen
+226,Casablanca,Sidi Maarouf,Villa,422,7,6,0,19,1,0,0,A rénover,7245000,Premium
+227,Casablanca,Maarif,Studio,35,1,1,6,10,0,0,1,A rénover,322000,Abordable
+228,Tanger,Mesnana,Studio,51,1,1,8,30,0,0,0,A rénover,167000,Abordable
+229,Casablanca,Hay Hassani,Duplex,152,3,2,0,0,0,0,1,A rénover,1923000,Premium
+230,Rabat,Youssoufia,Studio,40,1,1,3,16,1,0,1,A rénover,224000,Abordable
+231,Marrakech,Daoudiate,Studio,45,1,1,7,17,0,0,0,Neuf,331000,Abordable
+232,Rabat,Youssoufia,Appartement,79,4,3,10,6,0,1,1,A rénover,705000,Moyen
+233,Casablanca,Sidi Maarouf,Studio,39,1,1,2,21,1,0,0,A rénover,196000,Abordable
+234,Tanger,Malabata,Duplex,185,5,4,1,20,1,0,0,Neuf,3593000,Premium
+235,Rabat,Hay Riad,Studio,47,1,1,7,39,1,0,1,Bon état,353000,Abordable
+236,Marrakech,Gueliz,Duplex,192,3,2,5,10,1,0,0,Neuf,4956000,Premium
+237,Tanger,Malabata,Duplex,150,3,2,4,9,1,0,1,Bon état,2816000,Premium
+238,Tanger,Iberia,Studio,51,1,1,6,24,0,0,1,A rénover,194000,Abordable
+239,Marrakech,Targa,Studio,32,1,1,4,36,0,1,0,A rénover,150000,Abordable
+240,Casablanca,Hay Hassani,Duplex,180,3,2,5,13,0,0,1,A rénover,2161000,Premium
+241,Fes,Route Imouzzer,Appartement,119,4,3,0,4,1,1,1,Neuf,1213000,Moyen
+242,Marrakech,Massira,Duplex,192,3,2,9,9,1,1,1,Bon état,3063000,Premium
+243,Marrakech,Targa,Studio,39,1,1,4,18,0,1,1,Bon état,235000,Abordable
+244,Marrakech,Hivernage,Duplex,192,3,2,7,35,1,1,1,A rénover,2561000,Premium
+245,Fes,Saiss,Villa,339,4,3,0,37,0,1,1,Bon état,6437000,Premium
+246,Fes,Ville Nouvelle,Villa,367,7,6,0,14,1,0,1,A rénover,4128000,Premium
+247,Casablanca,Bernoussi,Appartement,157,4,3,0,30,1,1,1,A rénover,1427000,Moyen
+248,Rabat,Agdal,Villa,345,4,3,0,40,1,1,1,Neuf,10796000,Premium
+249,Fes,Aouinat Hajjaj,Duplex,207,5,4,10,40,1,1,0,Bon état,1565000,Premium
+250,Rabat,Akkari,Studio,60,1,1,5,35,0,0,0,A rénover,248000,Abordable
+251,Marrakech,Hivernage,Villa,180,7,6,0,36,0,0,1,A rénover,2803000,Premium
+252,Fes,Route Imouzzer,Villa,394,4,3,0,32,0,1,0,Neuf,5706000,Premium
+253,Tanger,Iberia,Studio,31,1,,3,18,0,1,0,Bon état,150000,Abordable
+254,Tanger,Malabata,Duplex,218,5,4,2,39,1,1,1,A rénover,2250000,Premium
+255,Marrakech,Massira,Studio,39,1,1,1,12,1,0,0,Neuf,279000,Abordable
+256,Rabat,Akkari,Studio,47,1,1,3,36,1,0,0,Bon état,267000,Abordable
+257,Tanger,Malabata,Villa,383,5,4,0,35,1,1,1,Bon état,7975000,Premium
+258,Marrakech,Gueliz,Appartement,102,3,2,4,33,0,1,0,Bon état,1276000,Moyen
+259,Fes,Saiss,Villa,379,4,3,0,5,0,1,1,Neuf,9878000,Premium
+260,Rabat,Hay Riad,Appartement,88,3,2,9,19,1,1,1,Bon état,1492000,Moyen
+261,Casablanca,Sidi Maarouf,Villa,381,4,3,0,37,0,1,0,Neuf,7656000,Premium
+262,Casablanca,Bernoussi,Villa,255,6,5,0,20,0,0,1,A rénover,3905000,Premium
+263,Marrakech,Massira,Duplex,125,5,4,3,9,0,1,1,Bon état,1700000,Premium
+264,Fes,Narjiss,Appartement,146,2,1,10,15,0,1,1,Neuf,1328000,Moyen
+265,Rabat,Hay Riad,Duplex,198,5,4,7,13,0,0,0,Neuf,5070000,Premium
+266,Tanger,Boukhalef,Appartement,133,4,3,10,3,0,0,1,Neuf,1724000,Premium
+267,Marrakech,Massira,Appartement,133,4,3,8,24,1,1,0,Bon état,1182000,Moyen
+268,Marrakech,Daoudiate,Studio,57,1,1,8,31,1,0,0,Bon état,314000,Abordable
+269,Rabat,Akkari,Studio,58,1,1,9,25,0,0,1,A rénover,273000,Abordable
+270,Rabat,Hay Riad,Studio,26,1,1,4,35,0,0,0,Bon état,196000,Abordable
+271,Marrakech,Massira,Studio,44,1,,3,32,1,0,1,Bon état,256000,Abordable
+272,Fes,Ville Nouvelle,Villa,341,5,4,0,5,1,1,0,Bon état,5665000,Premium
+273,Casablanca,Maarif,Duplex,148,3,2,8,29,0,0,0,Bon état,2670000,Premium
+274,Rabat,Hassan,Villa,430,6,5,0,8,0,1,1,A rénover,6541000,Premium
+275,Marrakech,Gueliz,Duplex,199,4,3,4,39,1,0,1,Neuf,3541000,Premium
+276,Marrakech,Hivernage,Studio,25,1,1,0,33,0,1,1,Bon état,198000,Abordable
+277,Rabat,Hay Riad,Appartement,132,3,2,8,17,0,1,1,Bon état,2249000,Premium
+278,Fes,Aouinat Hajjaj,Appartement,73,2,1,10,22,0,0,1,Bon état,592000,Abordable
+279,Tanger,Boukhalef,Studio,56,1,1,0,5,1,1,0,Neuf,411000,Abordable
+280,Marrakech,Daoudiate,Appartement,75,4,3,3,24,1,0,0,Neuf,841000,Moyen
+281,Marrakech,Hivernage,Studio,55,1,1,4,21,0,1,0,Neuf,594000,Abordable
+282,Rabat,Youssoufia,Appartement,120,2,1,4,25,1,1,1,Neuf,1624000,Premium
+283,Casablanca,Bernoussi,Appartement,83,2,1,7,20,0,0,1,Bon état,910000,Moyen
+284,Casablanca,Sidi Maarouf,Appartement,144,3,2,,8,1,0,0,Neuf,2378000,Premium
+285,Marrakech,Daoudiate,Villa,472,5,4,0,36,0,0,1,Neuf,8564000,Premium
+286,Marrakech,Massira,Studio,30,1,1,0,9,0,0,0,Bon état,185000,Abordable
+287,Rabat,Hassan,Studio,29,1,1,6,2,1,0,1,Neuf,291000,Abordable
+288,Tanger,Mesnana,Studio,49,1,1,9,25,0,1,1,Bon état,251000,Abordable
+289,Tanger,Boukhalef,Studio,36,1,1,8,39,1,0,0,Bon état,150000,Abordable
+290,Casablanca,Maarif,Appartement,124,4,3,0,37,1,0,0,A rénover,1264000,Moyen
+291,Tanger,California,Appartement,72,3,2,3,32,0,1,1,Bon état,818000,Moyen
+292,Tanger,Mesnana,Appartement,70,4,3,6,8,1,0,0,Bon état,644000,Moyen
+293,Casablanca,Sidi Maarouf,Villa,467,7,6,0,15,1,0,1,Bon état,10416000,Premium
+294,Tanger,Malabata,Villa,256,7,6,0,0,0,1,1,Neuf,9353000,Premium
+295,Casablanca,Hay Hassani,Duplex,142,4,3,9,6,1,0,1,Neuf,3189000,Premium
+296,Casablanca,Hay Hassani,Appartement,120,4,3,5,37,0,0,0,Neuf,1386000,Moyen
+297,Tanger,Boukhalef,Appartement,,4,3,3,28,1,1,0,A rénover,884000,Moyen
+298,Fes,Aouinat Hajjaj,Studio,30,1,1,3,19,0,0,0,Neuf,150000,Abordable
+299,Tanger,Mesnana,Appartement,63,3,2,,5,0,1,0,Neuf,754000,Moyen
+300,Rabat,Youssoufia,Villa,485,4,3,0,17,0,0,1,Neuf,10623000,Premium
+301,Casablanca,Ain Diab,Duplex,202,3,2,10,9,0,1,1,Neuf,5650000,Premium
+302,Tanger,Mesnana,Appartement,65,2,1,8,19,1,1,1,A rénover,417000,Abordable
+303,Casablanca,Maarif,Villa,453,4,3,0,11,1,0,0,Bon état,15949000,Premium
+304,Rabat,Akkari,Studio,36,1,1,6,20,1,1,0,Bon état,233000,Abordable
+305,Tanger,California,Duplex,203,3,2,9,27,0,0,0,Bon état,2774000,Premium
+306,Rabat,Hay Riad,Studio,33,1,1,10,6,0,1,1,Neuf,446000,Abordable
+307,Fes,Narjiss,Duplex,191,4,3,0,22,1,1,1,Bon état,1847000,Premium
+308,Rabat,Agdal,Studio,28,1,1,,27,0,0,1,A rénover,194000,Abordable
+309,Fes,Narjiss,Villa,330,7,6,0,11,0,0,0,A rénover,3532000,Premium
+310,Marrakech,Gueliz,Villa,315,4,3,0,6,0,1,1,A rénover,6796000,Premium
+311,Rabat,Hay Riad,Duplex,164,3,2,4,12,0,0,1,A rénover,2849000,Premium
+312,Rabat,Agdal,Villa,232,6,5,0,38,0,0,1,A rénover,4022000,Premium
+313,Tanger,California,Villa,248,6,5,0,28,1,1,1,A rénover,4267000,Premium
+314,Marrakech,Targa,Appartement,146,2,1,5,,0,1,0,Neuf,1880000,Premium
+315,Tanger,Mesnana,Duplex,208,4,3,7,15,1,1,0,A rénover,1955000,Premium
+316,Casablanca,Sidi Maarouf,Duplex,197,5,4,9,14,1,1,1,Bon état,3620000,Premium
+317,Marrakech,Daoudiate,Studio,29,1,1,0,29,0,0,0,A rénover,150000,Abordable
+318,Tanger,Boukhalef,Villa,292,7,6,0,38,0,0,1,Neuf,4622000,Premium
+319,Casablanca,Hay Hassani,Appartement,157,4,3,6,19,0,0,0,Bon état,1762000,Premium
+320,Fes,Ville Nouvelle,Studio,47,1,,7,34,0,0,1,Bon état,180000,Abordable
+321,Fes,Aouinat Hajjaj,Appartement,,4,3,1,18,1,1,1,Bon état,625000,Moyen
+322,Tanger,California,Studio,37,1,1,3,7,1,0,1,Neuf,403000,Abordable
+323,Fes,Saiss,Duplex,193,3,2,4,2,1,0,0,Bon état,3228000,Premium
+324,Fes,Ville Nouvelle,Villa,434,5,4,0,14,1,1,1,Bon état,6960000,Premium
+325,Marrakech,Massira,Appartement,142,2,1,9,38,1,1,0,Bon état,1295000,Moyen
+326,Tanger,California,Appartement,67,2,1,9,14,0,1,0,Bon état,955000,Moyen
+327,Casablanca,Ain Diab,Appartement,100,3,2,8,25,1,1,0,A rénover,1185000,Moyen
+328,Fes,Route Imouzzer,Appartement,71,2,1,10,36,0,1,0,Neuf,543000,Abordable
+329,Marrakech,Hivernage,Villa,199,6,5,0,30,0,1,1,A rénover,3278000,Premium
+330,Fes,Aouinat Hajjaj,Villa,215,5,4,0,28,1,1,1,Bon état,2624000,Premium
+331,Rabat,Youssoufia,Villa,413,6,5,0,2,0,1,1,Bon état,10438000,Premium
+332,Casablanca,Hay Hassani,Duplex,203,4,3,7,13,0,1,1,Neuf,3745000,Premium
+333,Casablanca,Ain Diab,Studio,30,1,1,0,14,1,1,1,A rénover,240000,Abordable
+334,Marrakech,Gueliz,Villa,243,4,3,0,0,1,0,1,Neuf,9817000,Premium
+335,Fes,Route Imouzzer,Duplex,121,5,4,1,1,1,0,0,A rénover,961000,Moyen
+336,Fes,Saiss,Appartement,106,3,2,2,24,1,1,0,Bon état,1286000,Moyen
+337,Tanger,Boukhalef,Duplex,123,4,3,10,27,0,1,0,Neuf,1447000,Moyen
+338,Fes,Ville Nouvelle,Villa,448,4,3,0,11,0,0,0,Neuf,6936000,Premium
+339,Tanger,Iberia,Appartement,87,4,3,5,13,1,1,1,Neuf,967000,Moyen
+340,Tanger,Iberia,Villa,240,5,4,0,12,0,1,0,Bon état,3933000,Premium
+341,Casablanca,Ain Diab,Duplex,201,5,4,7,4,0,1,0,A rénover,3859000,Premium
+342,Fes,Route Imouzzer,Appartement,96,4,3,4,37,1,0,1,A rénover,473000,Abordable
+343,Rabat,Hassan,Studio,43,1,1,10,34,1,1,0,Neuf,279000,Abordable
+344,Fes,Route Imouzzer,Studio,51,1,1,10,27,1,0,0,Bon état,227000,Abordable
+345,Tanger,Malabata,Studio,,1,1,7,35,1,1,1,Bon état,344000,Abordable
+346,Fes,Saiss,Appartement,92,4,3,3,29,1,1,1,Neuf,1113000,Moyen
+347,Rabat,Akkari,Studio,51,1,1,4,30,0,1,1,Neuf,385000,Abordable
+348,Tanger,Malabata,Studio,34,1,1,5,20,1,1,0,Bon état,264000,Abordable
+349,Tanger,Malabata,Studio,40,1,1,6,20,1,0,1,Neuf,372000,Abordable
+350,Rabat,Hay Riad,Studio,52,1,1,0,39,1,0,1,Neuf,517000,Abordable
+351,Marrakech,Gueliz,Studio,42,1,1,1,23,1,1,1,Bon état,367000,Abordable
+352,Tanger,Mesnana,Duplex,155,3,2,5,13,1,1,0,Bon état,1738000,Premium
+353,Casablanca,Ain Diab,Appartement,105,2,1,9,20,0,0,1,Neuf,1986000,Premium
+354,Casablanca,Hay Hassani,Villa,418,4,3,0,17,1,0,0,Neuf,9790000,Premium
+355,Fes,Narjiss,Duplex,177,3,2,6,,1,1,1,A rénover,1281000,Moyen
+356,Rabat,Hay Riad,Appartement,131,2,1,10,34,1,0,1,A rénover,1328000,Moyen
+357,Fes,Route Imouzzer,Duplex,173,5,4,3,17,1,1,1,Bon état,2001000,Premium
+358,Fes,Saiss,Studio,55,1,1,10,19,0,1,0,A rénover,262000,Abordable
+359,Tanger,California,Studio,57,1,1,2,32,0,1,0,Neuf,441000,Abordable
+360,Casablanca,Bernoussi,Villa,453,5,4,0,8,1,1,0,Bon état,11317000,Premium
+361,Rabat,Hay Riad,Villa,191,5,4,0,7,1,0,1,A rénover,4500000,Premium
+362,Fes,Ville Nouvelle,Duplex,187,5,4,9,16,0,1,0,A rénover,1496000,Moyen
+363,Fes,Narjiss,Villa,244,7,6,0,7,0,1,1,Bon état,3624000,Premium
+364,Rabat,Agdal,Appartement,146,2,1,6,7,0,0,0,Bon état,2558000,Premium
+365,Marrakech,Gueliz,Appartement,128,2,1,5,20,0,1,0,Bon état,1908000,Premium
+366,Marrakech,Gueliz,Duplex,213,5,4,9,10,1,1,0,Neuf,5896000,Premium
+367,Fes,Aouinat Hajjaj,Appartement,149,3,2,3,18,0,1,1,Neuf,1448000,Moyen
+368,Rabat,Youssoufia,Duplex,200,3,2,7,21,1,1,1,A rénover,2249000,Premium
+369,Fes,Narjiss,Villa,254,5,4,0,3,1,1,1,A rénover,3424000,Premium
+370,Casablanca,Sidi Maarouf,Appartement,155,3,2,0,3,1,0,0,A rénover,1433000,Moyen
+371,Marrakech,Hivernage,Studio,58,1,1,4,5,1,0,1,Neuf,732000,Moyen
+372,Casablanca,Ain Diab,Duplex,163,4,3,2,13,1,0,0,Bon état,3539000,Premium
+373,Fes,Aouinat Hajjaj,Studio,56,1,1,4,16,0,1,0,A rénover,184000,Abordable
+374,Rabat,Agdal,Villa,224,7,6,0,7,1,0,1,A rénover,5817000,Premium
+375,Marrakech,Targa,Appartement,61,4,3,4,12,1,0,1,A rénover,505000,Abordable
+376,Tanger,Boukhalef,Villa,456,5,4,0,3,0,1,0,A rénover,6147000,Premium
+377,Fes,Ville Nouvelle,Studio,30,1,1,6,32,1,0,0,Bon état,150000,Abordable
+378,Rabat,Agdal,Duplex,194,5,4,8,2,1,0,0,Bon état,4367000,Premium
+379,Marrakech,Massira,Duplex,141,4,3,4,39,0,0,1,A rénover,1093000,Moyen
+380,Tanger,Boukhalef,Appartement,70,3,2,9,9,0,0,1,A rénover,504000,Abordable
+381,Tanger,Iberia,Appartement,138,4,3,1,13,0,1,0,Neuf,1417000,Moyen
+382,Tanger,Boukhalef,Duplex,154,4,3,7,26,0,0,0,A rénover,1204000,Moyen
+383,Casablanca,Maarif,Appartement,61,3,2,3,2,0,1,1,A rénover,988000,Moyen
+384,Rabat,Akkari,Studio,46,1,1,6,17,1,1,0,Bon état,284000,Abordable
+385,Tanger,Iberia,Villa,479,7,6,0,40,1,0,1,Bon état,6023000,Premium
+386,Casablanca,Maarif,Studio,56,1,1,9,30,1,0,0,Bon état,479000,Abordable
+387,Fes,Aouinat Hajjaj,Villa,246,7,6,0,32,0,0,0,Bon état,2664000,Premium
+388,Casablanca,Bernoussi,Villa,355,7,6,0,19,1,1,1,A rénover,6387000,Premium
+389,Casablanca,Ain Diab,Studio,60,1,1,1,36,0,1,1,Bon état,534000,Abordable
+390,Marrakech,Targa,Appartement,144,2,1,6,21,0,1,1,Bon état,1367000,Moyen
+391,Fes,Narjiss,Duplex,131,4,3,5,10,0,0,0,A rénover,1008000,Moyen
+392,Rabat,Hassan,Villa,378,7,6,0,23,1,0,1,A rénover,5063000,Premium
+393,Casablanca,Bernoussi,Appartement,142,2,1,7,18,1,1,1,Bon état,1712000,Premium
+394,Marrakech,Gueliz,Studio,35,1,1,0,25,1,0,1,A rénover,206000,Abordable
+395,Casablanca,Bernoussi,Villa,397,4,3,0,15,1,0,1,Bon état,8732000,Premium
+396,Rabat,Hassan,Appartement,136,3,2,7,1,0,1,1,Neuf,1950000,Premium
+397,Casablanca,Bernoussi,Appartement,142,2,1,7,18,1,1,1,Bon état,1712000,Premium
+398,Tanger,Iberia,Duplex,162,4,3,10,38,0,1,1,A rénover,1253000,Moyen
+399,Fes,Saiss,Duplex,181,3,2,5,19,1,1,0,Bon état,2593000,Premium
+400,Marrakech,Gueliz,Villa,315,4,3,0,6,0,1,1,A rénover,6796000,Premium
+401,Marrakech,Daoudiate,Appartement,89,3,2,6,8,0,0,0,A rénover,751000,Moyen
+402,Tanger,Malabata,Studio,54,1,1,3,4,1,0,0,A rénover,383000,Abordable
+403,Marrakech,Massira,Duplex,177,4,3,0,2,1,0,0,Bon état,2381000,Premium
+404,Rabat,Hassan,Duplex,131,5,4,7,3,1,0,1,Bon état,2225000,Premium
+405,Marrakech,Hivernage,Appartement,95,3,2,3,29,1,1,0,Bon état,1391000,Moyen
+406,Tanger,Malabata,Duplex,211,5,4,5,11,1,1,1,Neuf,4468000,Premium
+407,Marrakech,Targa,Villa,347,5,4,0,9,0,1,1,A rénover,5347000,Premium
+408,Rabat,Agdal,Appartement,150,2,1,0,10,1,1,1,Neuf,3252000,Premium
+409,Tanger,California,Studio,44,1,1,5,6,0,0,1,Neuf,478000,Abordable
+410,Casablanca,Bernoussi,Villa,407,4,3,0,20,1,0,1,Bon état,9432000,Premium
+411,Tanger,Boukhalef,Appartement,117,4,3,7,37,1,1,0,Bon état,896000,Moyen
+412,Marrakech,Gueliz,Appartement,67,4,3,8,12,0,0,1,A rénover,770000,Moyen
+413,Marrakech,Massira,Villa,350,5,4,0,4,0,0,1,Bon état,7439000,Premium
+414,Rabat,Hassan,Duplex,220,4,3,,3,0,0,1,Neuf,3943000,Premium
+415,Tanger,Iberia,Villa,321,7,6,0,40,0,1,1,,5144000,Premium
+416,Tanger,Boukhalef,Appartement,81,2,1,8,25,1,0,1,Bon état,732000,Moyen
+417,Casablanca,Maarif,Studio,38,1,1,2,35,1,0,1,Neuf,398000,Abordable
+418,Casablanca,Ain Diab,Appartement,64,3,2,1,32,0,1,1,Neuf,1212000,Moyen
+419,Marrakech,Hivernage,Studio,41,1,1,2,3,1,0,0,Bon état,437000,Abordable
+420,Fes,Route Imouzzer,Duplex,144,5,4,2,34,1,1,1,Bon état,1420000,Moyen
+421,Marrakech,Hivernage,Villa,437,6,5,0,7,1,1,1,A rénover,10801000,Premium
+422,Fes,Narjiss,Villa,244,7,6,0,7,0,1,1,Bon état,3624000,Premium
+423,Rabat,Hay Riad,Duplex,155,4,3,2,21,1,1,1,Bon état,3565000,Premium
+424,Rabat,Hassan,Appartement,159,4,3,10,27,1,1,0,A rénover,1243000,Moyen
+425,Casablanca,Ain Diab,Duplex,182,5,4,3,30,1,1,0,Neuf,4357000,Premium
+426,Rabat,Akkari,Studio,43,1,1,4,15,0,0,1,A rénover,218000,Abordable
+427,Marrakech,Targa,Duplex,201,4,3,1,14,1,0,1,A rénover,1991000,Premium
+428,Fes,Aouinat Hajjaj,Studio,40,1,1,4,9,0,1,1,Bon état,190000,Abordable
+429,Casablanca,Sidi Maarouf,Villa,241,7,6,0,11,0,0,0,Neuf,5719000,Premium
+430,Marrakech,Targa,Appartement,150,4,3,5,36,0,0,1,A rénover,898000,Moyen
+431,Tanger,California,Studio,59,1,1,6,20,1,0,0,Neuf,542000,Abordable
+432,Casablanca,Ain Diab,Villa,444,4,3,0,25,0,1,1,Bon état,12999000,Premium
+433,Fes,Ville Nouvelle,Villa,422,6,5,0,22,0,1,0,Bon état,5110000,Premium
+434,Fes,Ville Nouvelle,Studio,26,1,1,6,16,0,0,0,Neuf,150000,Abordable
+435,Rabat,Hassan,Villa,250,6,5,0,33,0,1,0,A rénover,3435000,Premium
+436,Rabat,Hay Riad,Appartement,103,2,1,9,35,0,0,0,Neuf,1668000,Premium
+437,Rabat,Hay Riad,Studio,30,1,1,3,10,1,0,0,Neuf,404000,Abordable
+438,Marrakech,Massira,Appartement,105,2,1,5,15,0,1,0,Neuf,1255000,Moyen
+439,Fes,Ville Nouvelle,Duplex,217,3,2,3,17,0,1,1,A rénover,1706000,Premium
+440,Casablanca,Bernoussi,Villa,282,7,,0,22,1,0,0,Neuf,7143000,Premium
+441,Tanger,California,Villa,182,5,4,0,,1,1,0,Bon état,3850000,Premium
+442,Rabat,Youssoufia,Appartement,137,2,1,6,25,1,0,0,A rénover,1045000,Moyen
+443,Casablanca,Ain Diab,Appartement,95,3,2,5,25,1,0,0,A rénover,1203000,Moyen
+444,Tanger,Boukhalef,Studio,53,1,1,10,17,0,0,0,Neuf,299000,Abordable
+445,Tanger,Malabata,Appartement,61,4,3,2,32,1,1,0,Neuf,880000,Moyen
+446,Marrakech,Gueliz,Studio,50,1,1,9,6,1,1,1,Neuf,693000,Moyen
+447,Fes,Route Imouzzer,Duplex,196,5,4,4,29,1,0,0,A rénover,1363000,Moyen
+448,Casablanca,Maarif,Villa,261,7,6,0,38,0,1,1,A rénover,5677000,Premium
+449,Marrakech,Massira,Duplex,173,3,2,3,38,0,1,0,Bon état,1835000,Premium
+450,Casablanca,Ain Diab,Villa,281,7,6,0,23,0,1,0,Neuf,11042000,Premium
+451,Casablanca,Maarif,Appartement,142,4,3,4,13,1,0,1,A rénover,2027000,Premium
+452,Rabat,Agdal,Duplex,195,4,3,9,28,0,1,1,A rénover,2597000,Premium
+453,Rabat,Hassan,Villa,200,6,5,0,24,0,1,1,A rénover,3013000,Premium
+454,Fes,Ville Nouvelle,Studio,57,1,1,5,24,1,0,0,Bon état,254000,Abordable
+455,Fes,Saiss,Villa,339,4,3,0,37,0,1,1,Bon état,6437000,Premium
+456,Rabat,Hay Riad,Studio,50,1,1,9,40,0,1,1,A rénover,324000,Abordable
+457,Fes,Ville Nouvelle,Duplex,130,4,3,9,18,1,0,0,A rénover,1038000,Moyen
+458,Marrakech,Hivernage,Studio,57,1,1,7,16,0,0,1,Bon état,465000,Abordable
+459,Marrakech,Hivernage,Duplex,202,5,4,2,10,0,0,1,Neuf,4591000,Premium
+460,Marrakech,Gueliz,Duplex,204,4,3,,0,1,0,0,A rénover,3564000,Premium
+461,Rabat,Hay Riad,Studio,38,1,1,3,12,0,1,0,Neuf,427000,Abordable
+462,Rabat,Akkari,Duplex,164,5,4,9,6,1,0,1,Bon état,2825000,Premium
+463,Tanger,Iberia,Appartement,98,2,1,1,1,1,0,0,A rénover,697000,Moyen
+464,Fes,Aouinat Hajjaj,Villa,347,6,5,0,10,1,1,1,A rénover,4459000,Premium
+465,Tanger,Malabata,Villa,449,5,4,0,36,0,1,0,A rénover,6493000,Premium
+466,Fes,Ville Nouvelle,Appartement,107,2,1,4,36,1,0,1,Bon état,726000,Moyen
+467,Marrakech,Gueliz,Villa,208,6,5,0,25,0,1,0,Neuf,6655000,Premium
+468,Casablanca,Ain Diab,Duplex,130,4,3,10,3,1,1,1,A rénover,2463000,Premium
+469,Rabat,Youssoufia,Studio,46,1,1,7,13,1,1,1,Neuf,401000,Abordable
+470,Casablanca,Ain Diab,Villa,293,5,4,0,13,1,1,0,A rénover,6730000,Premium
+471,Fes,Narjiss,Duplex,144,5,4,8,8,0,1,1,Bon état,1783000,Premium
+472,Rabat,Akkari,Duplex,190,5,4,1,36,0,1,1,A rénover,1856000,Premium
+473,Marrakech,Daoudiate,Appartement,147,2,1,4,40,0,1,0,A rénover,826000,Moyen
+474,Fes,Saiss,Duplex,187,4,3,6,3,0,0,0,Bon état,2970000,Premium
+475,Tanger,California,Appartement,67,3,2,5,6,0,0,0,A rénover,674000,Moyen
+476,Casablanca,Ain Diab,Studio,37,1,1,0,38,0,0,0,Bon état,285000,Abordable
+477,Rabat,Hassan,Duplex,173,5,4,2,36,1,1,0,Bon état,2174000,Premium
+478,Tanger,Boukhalef,Villa,467,5,4,0,15,0,1,1,Bon état,8027000,Premium
+479,Tanger,Boukhalef,Villa,222,4,3,0,14,1,0,1,Neuf,4489000,Premium
+480,Rabat,Agdal,Studio,48,1,1,10,20,1,0,0,Neuf,490000,Abordable
+481,Marrakech,Hivernage,Appartement,74,4,3,0,15,0,1,0,Bon état,1160000,Moyen
+482,Casablanca,Sidi Maarouf,Duplex,153,5,4,9,36,0,0,1,Neuf,2354000,Premium
+483,Rabat,Agdal,Duplex,217,3,2,4,26,0,0,0,Neuf,4514000,Premium
+484,Tanger,Mesnana,Studio,32,1,1,2,6,1,1,1,A rénover,161000,Abordable
+485,Marrakech,Targa,Studio,,1,1,6,17,0,0,1,Neuf,209000,Abordable
+486,Rabat,Akkari,Duplex,133,3,2,6,36,1,1,1,Neuf,2218000,Premium
+487,Marrakech,Massira,Appartement,112,2,1,5,38,0,0,1,Bon état,877000,Moyen
+488,Fes,Aouinat Hajjaj,Duplex,147,5,4,3,19,1,1,1,A rénover,1168000,Moyen
+489,Marrakech,Hivernage,Appartement,155,3,2,4,23,0,1,1,Bon état,2154000,Premium
+490,Marrakech,Targa,Appartement,157,2,1,9,24,1,0,0,Neuf,1809000,Premium
+491,Rabat,Youssoufia,Studio,48,1,1,,13,1,0,0,A rénover,238000,Abordable
+492,Rabat,Akkari,Villa,310,5,4,0,21,0,1,1,Neuf,7416000,Premium
+493,Fes,Ville Nouvelle,Villa,304,4,3,0,36,0,0,0,Bon état,3252000,Premium
+494,Rabat,Hay Riad,Duplex,184,3,2,0,2,0,1,1,A rénover,3402000,Premium
+495,Marrakech,Hivernage,Studio,42,1,1,0,32,0,1,1,Neuf,367000,Abordable
+496,Rabat,Akkari,Villa,361,6,5,0,21,1,1,0,A rénover,5840000,Premium
+497,Marrakech,Targa,Studio,27,1,1,7,34,0,1,0,A rénover,150000,Abordable
+498,Casablanca,Sidi Maarouf,Studio,49,1,1,3,33,1,1,1,Bon état,340000,Abordable
+499,Tanger,Mesnana,Duplex,151,3,2,5,36,1,0,0,Bon état,1548000,Premium
+500,Rabat,Akkari,Studio,54,1,1,4,7,0,0,1,A rénover,303000,Abordable
+501,Marrakech,Hivernage,Duplex,219,3,2,10,9,0,0,0,Bon état,4229000,Premium
+502,Fes,Ville Nouvelle,Appartement,93,3,2,7,13,1,1,0,Neuf,868000,Moyen
+503,Tanger,Mesnana,Appartement,76,3,2,10,4,1,1,1,Neuf,1030000,Moyen
+504,Tanger,Iberia,Studio,29,1,1,4,22,1,1,0,Neuf,193000,Abordable
+505,Marrakech,Daoudiate,Villa,391,7,6,0,11,1,1,1,Bon état,8191000,Premium
+506,Tanger,Malabata,Appartement,99,4,3,6,21,0,0,1,A rénover,890000,Moyen
+507,Marrakech,Hivernage,Duplex,209,4,3,10,11,0,0,1,Neuf,4891000,Premium
+508,Casablanca,Sidi Maarouf,Appartement,71,4,3,9,40,1,0,1,Bon état,672000,Moyen
+509,Tanger,Mesnana,Appartement,155,2,1,7,28,1,0,1,A rénover,891000,Moyen
+510,Fes,Ville Nouvelle,Studio,57,1,1,4,10,0,1,0,Bon état,262000,Abordable
